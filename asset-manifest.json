@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/bateria-electronica/static/css/main.c4e52c58.css",
+    "main.js": "/bateria-electronica/static/js/main.af4df2ae.js",
+    "index.html": "/bateria-electronica/index.html",
+    "main.c4e52c58.css.map": "/bateria-electronica/static/css/main.c4e52c58.css.map",
+    "main.af4df2ae.js.map": "/bateria-electronica/static/js/main.af4df2ae.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c4e52c58.css",
+    "static/js/main.af4df2ae.js"
+  ]
+}
